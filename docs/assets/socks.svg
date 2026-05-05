@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Merino crew sock product illustration</title>
+  <desc id="desc">A pair of folded cream and charcoal crew socks on a neutral wholesale product background.</desc>
+  <rect width="900" height="900" fill="#f3eee7"/>
+  <rect x="90" y="92" width="720" height="716" rx="22" fill="#fbfaf7" stroke="#d8d0c5"/>
+  <path d="M218 280c0-42 34-76 76-76h76c38 0 70 29 75 66l36 260c7 53-34 100-87 100H284c-37 0-66-30-66-66V280Z" fill="#ded5c8"/>
+  <path d="M288 205h94c33 0 61 24 66 57l14 91H218v-73c0-41 31-75 70-75Z" fill="#2d2a26"/>
+  <path d="M243 358h226l16 116H218V383c0-14 11-25 25-25Z" fill="#f7f3ed"/>
+  <path d="M218 475h269l10 75H218v-75Z" fill="#b7c7bd"/>
+  <path d="M218 550h281l3 24c4 31-20 58-51 58H274c-31 0-56-25-56-56v-26Z" fill="#ded5c8"/>
+  <path d="M464 257c-2-39 28-72 67-75l78-6c39-3 74 27 77 66l22 287c5 63-45 116-108 116H488c-33 0-60-27-60-60V389l36-132Z" fill="#f0e8dd"/>
+  <path d="M536 182l79-6c37-3 70 24 75 61l11 85-228 17-8-82c-4-39 31-72 71-75Z" fill="#34302b"/>
+  <path d="M483 354l221-17 10 122-247 19v-85c0-20 6-38 16-39Z" fill="#fffaf3"/>
+  <path d="M467 479l248-19 8 95-256 20v-96Z" fill="#bdcbbf"/>
+  <path d="M467 576l256-20 2 24c4 43-30 80-73 80H525c-32 0-58-26-58-58v-26Z" fill="#f0e8dd"/>
+  <path d="M215 706h480" stroke="#d3cabd" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="690" cy="235" r="44" fill="#e6d39a"/>
+  <path d="M671 235h38M690 216v38" stroke="#6b5623" stroke-width="8" stroke-linecap="round"/>
+</svg>

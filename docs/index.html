@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Faire Reviews Prototype Walkthrough</title>
+    <meta
+      name="description"
+      content="Clickable prototype walkthrough for the Faire reviews PRD: brand trust signals, low-coverage review solicitation, and incentivized cold-start product reviews."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-shell" id="top">
+      <div class="market-strip">Shop wholesale online from over 100,000 brands.</div>
+      <nav class="top-nav" aria-label="Prototype navigation">
+        <a class="brand-mark" href="#top" aria-label="Back to top">FAIRE</a>
+        <div class="search-pill" aria-label="Search preview">
+          <span class="search-dot"></span>
+          <span>Search wholesale products or brands</span>
+        </div>
+        <div class="nav-links">
+          <a href="#brand-trust">Brand trust</a>
+          <a href="#solicitation">Review asks</a>
+          <a href="#cold-start">Cold start</a>
+        </div>
+        <a class="nav-cta" href="#summary">Experience map</a>
+      </nav>
+      <div class="category-row" aria-label="Faire category preview">
+        <span>Featured</span>
+        <span>New</span>
+        <span>Home decor</span>
+        <span>Food & drink</span>
+        <span>Women</span>
+        <span>Beauty & wellness</span>
+        <span>Jewelry</span>
+        <span>Paper & novelty</span>
+        <span>Kids & baby</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Clickable PRD walkthrough</p>
+          <h1>Reviews should make the next order feel less like a guess.</h1>
+          <p>
+            This prototype tees up the three product experiences in the PRD. Each step shows the Merchant
+            uncertainty, the proposed Faire surface, and the behavior we want without turning review collection
+            into paperwork.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#brand-trust">Start walkthrough</a>
+            <a class="button secondary" href="#summary">View experience map</a>
+          </div>
+        </div>
+        <div class="hero-preview" aria-label="Product detail preview">
+          <div class="browser-bar">
+            <span></span><span></span><span></span>
+            <p>faire.com/product/merino-crew-sock</p>
+          </div>
+          <div class="preview-product">
+            <div class="preview-media">
+              <img src="assets/socks.svg" alt="Illustrated wholesale sock product" />
+            </div>
+            <div class="preview-detail">
+              <p class="small-label">Northline Goods</p>
+              <h2>Wholesale Merino Crew Sock</h2>
+              <div class="rating-line">4.8 Brand rating (8 reviews)</div>
+              <div class="trust-badge mini">
+                <strong>Smooth Order History</strong>
+                <span>42 recent orders, no unresolved issues</span>
+              </div>
+              <button class="button dark" type="button">Unlock wholesale pricing</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary-band" id="summary">
+        <div class="summary-copy">
+          <p class="eyebrow">Experience map</p>
+          <h2>Three interventions, one trust-coverage strategy.</h2>
+        </div>
+        <div class="summary-grid">
+          <a class="summary-item" href="#brand-trust">
+            <span>1</span>
+            <strong>Brand Trust Signals</strong>
+            <p>Use recent fulfilled orders to reassure Merchants when written reviews are sparse or stale.</p>
+          </a>
+          <a class="summary-item" href="#solicitation">
+            <span>2</span>
+            <strong>Low-Coverage Review Asks</strong>
+            <p>Prompt after delivery or reorder when one more useful review could change confidence.</p>
+          </a>
+          <a class="summary-item" href="#cold-start">
+            <span>3</span>
+            <strong>Cold-Start Reviews</strong>
+            <p>Offer free or discounted products for high-quality honest reviews on selected new items.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="walkthrough-section" id="brand-trust" data-section="brand-trust">
+        <div class="section-header">
+          <p class="eyebrow">1. Brand Trust Signals</p>
+          <h2>Recent reliability fills the gap when written reviews are old.</h2>
+          <p>
+            The Merchant does not always need another paragraph. Sometimes they need to know the Brand is active,
+            fulfilling orders, and not leaving quality or service issues unresolved.
+          </p>
+        </div>
+
+        <div class="experience-layout">
+          <aside class="context-panel">
+            <h3>What the Merchant sees</h3>
+            <p>
+              A passive trust badge appears on the Brand page, product detail page, and review module when Faire
+              has recent evidence of smooth order fulfillment.
+            </p>
+            <div class="mode-toggle" role="group" aria-label="Brand trust screen mode">
+              <button class="mode-button is-active" type="button" data-trust-mode="with">With signal</button>
+              <button class="mode-button" type="button" data-trust-mode="without">Without signal</button>
+            </div>
+            <div class="callout-stack">
+              <article class="callout is-active" data-callout="signal">
+                <span>1</span>
+                <p><strong>Badge copy is specific.</strong> It says what happened: 42 orders, 30 days, no unresolved issues.</p>
+              </article>
+              <article class="callout">
+                <span>2</span>
+                <p><strong>It is not a Faire guarantee.</strong> The detail drawer explains the signal window and limits.</p>
+              </article>
+              <article class="callout">
+                <span>3</span>
+                <p><strong>It complements reviews.</strong> Product quality still needs product-level proof.</p>
+              </article>
+            </div>
+          </aside>
+
+          <div class="faire-screen product-screen">
+            <div class="screen-nav">
+              <div class="brand-mark small">FAIRE</div>
+              <div class="screen-search">Search products or brands</div>
+              <button type="button">Sign up to buy</button>
+            </div>
+            <div class="product-grid">
+              <div class="product-gallery">
+                <img class="product-main-image" src="assets/socks.svg" alt="Merino crew sock product illustration" />
+                <div class="thumb-row">
+                  <img src="assets/socks.svg" alt="" />
+                  <img src="assets/product-flatlay.svg" alt="" />
+                  <img src="assets/shop-shelf.svg" alt="" />
+                </div>
+              </div>
+              <div class="product-copy">
+                <div class="brand-row">
+                  <span>Northline Goods</span>
+                  <span class="muted">$150 min</span>
+                </div>
+                <h3>Wholesale Merino Crew Sock</h3>
+                <p class="price-line"><span>WSP</span> $6.50 <span>MSRP $14.00</span></p>
+                <div class="rating-line">4.8 Brand rating (8 reviews)</div>
+                <div class="trust-badge full" data-trust-badge>
+                  <div>
+                    <strong>Smooth Order History</strong>
+                    <p>42 orders fulfilled in the last 30 days with no unresolved quality or fulfillment issues.</p>
+                  </div>
+                  <button class="inline-link" type="button" data-open-drawer>Details</button>
+                </div>
+                <div class="stale-warning" data-stale-warning hidden>
+                  No written reviews since 2020. Merchant has no recent signal that this Brand is still active.
+                </div>
+                <div class="policy-stack">
+                  <div><strong>Estimated delivery</strong><span>May 13-20</span></div>
+                  <div><strong>Ships from</strong><span>United States</span></div>
+                  <div><strong>Returns</strong><span>Free returns on opening orders</span></div>
+                </div>
+                <button class="button dark full-width" type="button">Unlock wholesale pricing</button>
+              </div>
+            </div>
+            <div class="review-module">
+              <div class="review-summary">
+                <div>
+                  <strong>4.8</strong>
+                  <span>Brand rating</span>
+                </div>
+                <div class="rating-bars" aria-hidden="true">
+                  <span style="--w: 88%"></span>
+                  <span style="--w: 10%"></span>
+                  <span style="--w: 4%"></span>
+                </div>
+                <div class="metric-row">
+                  <span>4.8 Product quality</span>
+                  <span>4.9 Fulfillment</span>
+                  <span>4.7 Communication</span>
+                </div>
+              </div>
+              <div class="reviews-tabs">
+                <button class="is-active" type="button">Product reviews (1)</button>
+                <button type="button">Brand reviews (8)</button>
+              </div>
+              <article class="review-card">
+                <img src="assets/shop-shelf.svg" alt="" />
+                <div>
+                  <strong>Packaging was clean and easy to merchandise.</strong>
+                  <p>We sold through the first case quickly. The socks felt closer to the listing than I expected.</p>
+                  <span>Mar 14, 2026 - Lena - Port Townsend, WA</span>
+                </div>
+              </article>
+            </div>
+            <div class="detail-drawer" data-drawer hidden>
+              <button class="close-drawer" type="button" data-close-drawer aria-label="Close details">x</button>
+              <p class="eyebrow">Signal detail</p>
+              <h3>Smooth Order History</h3>
+              <p>
+                Faire is showing this because Northline Goods fulfilled 42 orders in the last 30 days and has no
+                unresolved quality, fulfillment, or service issues in that window.
+              </p>
+              <p class="fine-print">
+                This is recent reliability evidence. It does not replace Product reviews or guarantee future order quality.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="walkthrough-section" id="solicitation" data-section="solicitation">
+        <div class="section-header">
+          <p class="eyebrow">2. Improved Review Solicitation For Low-Coverage Items</p>
+          <h2>Ask when the Merchant is already back in Faire and the Product still needs proof.</h2>
+          <p>
+            Products with fewer than 3 reviews get one extra prompt on app or website open, and another on reorder.
+            High-coverage products stay in the lighter email-only path.
+          </p>
+        </div>
+
+        <div class="experience-layout reverse">
+          <aside class="context-panel">
+            <h3>Prototype controls</h3>
+            <p>
+              Switch between the two proposed prompt moments. Use the review action to open the lightweight
+              product-specific form.
+            </p>
+            <div class="mode-toggle vertical" role="group" aria-label="Review solicitation mode">
+              <button class="mode-button is-active" type="button" data-prompt-mode="open">Next open prompt</button>
+              <button class="mode-button" type="button" data-prompt-mode="reorder">Reorder prompt</button>
+            </div>
+            <div class="callout-stack">
+              <article class="callout is-active">
+                <span>1</span>
+                <p><strong>The ask is targeted.</strong> This item has 1 Product review, so another useful review matters.</p>
+              </article>
+              <article class="callout">
+                <span>2</span>
+                <p><strong>The prompt is dismissible.</strong> It should never block browsing, buying, or reordering.</p>
+              </article>
+              <article class="callout">
+                <span>3</span>
+                <p><strong>The form is product-specific.</strong> It asks for quality, packaging, photos, and sell-through context.</p>
+              </article>
+            </div>
+          </aside>
+
+          <div class="faire-screen prompt-screen">
+            <div class="screen-nav compact">
+              <div class="brand-mark small">FAIRE</div>
+              <div class="screen-search">Search wholesale products or brands</div>
+              <button type="button">Account</button>
+            </div>
+            <div class="dashboard-row">
+              <div>
+                <p class="small-label">Welcome back</p>
+                <h3>Recommended for your shop</h3>
+              </div>
+              <div class="eligibility-pill">Low-coverage products only</div>
+            </div>
+
+            <div class="prompt-state is-active" data-prompt-state="open">
+              <div class="home-grid">
+                <article class="brand-card">
+                  <img src="assets/product-flatlay.svg" alt="Wholesale product flatlay" />
+                  <span>Bestseller</span>
+                  <strong>Juniper Market</strong>
+                  <p>Paper & novelty - $100 min</p>
+                </article>
+                <article class="brand-card">
+                  <img src="assets/candle-set.svg" alt="Candle set product illustration" />
+                  <span>New</span>
+                  <strong>Studio Hearth</strong>
+                  <p>Home decor - $150 min</p>
+                </article>
+                <article class="brand-card">
+                  <img src="assets/socks.svg" alt="Sock product illustration" />
+                  <span>1 Product review</span>
+                  <strong>Northline Goods</strong>
+                  <p>Accessories - $150 min</p>
+                </article>
+              </div>
+              <div class="review-prompt docked">
+                <button class="prompt-close" type="button" aria-label="Dismiss prompt">x</button>
+                <p class="eyebrow">Help another retailer decide</p>
+                <h3>How did the Merino Crew Sock perform?</h3>
+                <p>
+                  This Product has 1 review. A short Product review can help the next Merchant judge quality,
+                  packaging, and store fit.
+                </p>
+                <div class="prompt-actions">
+                  <button class="button dark" type="button" data-open-review>Review product</button>
+                  <button class="button ghost" type="button">Skip</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="prompt-state" data-prompt-state="reorder">
+              <div class="order-header">
+                <div>
+                  <p class="small-label">Order history</p>
+                  <h3>Ready to reorder?</h3>
+                </div>
+                <button class="button secondary" type="button">View all orders</button>
+              </div>
+              <article class="reorder-card">
+                <img src="assets/socks.svg" alt="Sock product illustration" />
+                <div>
+                  <p class="small-label">Delivered Apr 18</p>
+                  <h3>Merino Crew Sock</h3>
+                  <p>Northline Goods - sold through 80% of first case in 14 days</p>
+                  <div class="reorder-actions">
+                    <button class="button dark" type="button">Reorder</button>
+                    <button class="button secondary" type="button" data-open-review>Leave Product review</button>
+                  </div>
+                </div>
+                <div class="review-prompt inline">
+                  <p class="eyebrow">Low review coverage</p>
+                  <strong>1 of 3 target reviews</strong>
+                  <span>Your reorder is a strong satisfaction signal.</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="review-modal" data-review-modal hidden>
+              <div class="review-dialog" role="dialog" aria-modal="true" aria-labelledby="review-title">
+                <button class="close-drawer" type="button" data-close-review aria-label="Close review form">x</button>
+                <p class="eyebrow">Product review</p>
+                <h3 id="review-title">Review Merino Crew Sock</h3>
+                <div class="star-input" aria-label="Rating preview">
+                  <button type="button">1</button>
+                  <button type="button">2</button>
+                  <button type="button">3</button>
+                  <button type="button">4</button>
+                  <button class="is-active" type="button">5</button>
+                </div>
+                <label>
+                  What should another retailer know?
+                  <textarea>Soft hand feel, accurate color, and easy to merchandise near the register. We sold through most of the first case in two weeks.</textarea>
+                </label>
+                <div class="chip-row">
+                  <span>Quality</span>
+                  <span>Packaging</span>
+                  <span>Sell-through</span>
+                  <span>Matches listing</span>
+                </div>
+                <div class="photo-drop">Add photos</div>
+                <button class="button dark full-width" type="button">Submit honest review</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="walkthrough-section" id="cold-start" data-section="cold-start">
+        <div class="section-header">
+          <p class="eyebrow">3. Incentivized Cold-Start Product Reviews</p>
+          <h2>Break the loop where low sales create low reviews and low reviews suppress sales.</h2>
+          <p>
+            Faire can selectively offer free or discounted Products to high-engagement Merchants in exchange for
+            high-quality honest reviews. The incentive is for the review, not the rating.
+          </p>
+        </div>
+
+        <div class="experience-layout">
+          <aside class="context-panel">
+            <h3>What makes the program trustworthy</h3>
+            <p>
+              The offer is explicit, the review has quality requirements, and the resulting Product review carries
+              a clear disclosure.
+            </p>
+            <div class="mode-toggle vertical" role="group" aria-label="Cold-start state">
+              <button class="mode-button is-active" type="button" data-cold-mode="offer">Merchant offer</button>
+              <button class="mode-button" type="button" data-cold-mode="after">After reviews land</button>
+            </div>
+            <div class="callout-stack">
+              <article class="callout is-active">
+                <span>1</span>
+                <p><strong>Targeted eligibility.</strong> The program goes to Merchants with relevant buying and review history.</p>
+              </article>
+              <article class="callout">
+                <span>2</span>
+                <p><strong>Quality floor.</strong> 50+ words, 3+ photos, verified order, and relevance checks.</p>
+              </article>
+              <article class="callout">
+                <span>3</span>
+                <p><strong>Disclosure stays visible.</strong> Merchants can judge the review with the incentive in mind.</p>
+              </article>
+            </div>
+          </aside>
+
+          <div class="faire-screen cold-screen">
+            <div class="screen-nav compact">
+              <div class="brand-mark small">FAIRE</div>
+              <div class="screen-search">Search wholesale products or brands</div>
+              <button type="button">Review program</button>
+            </div>
+
+            <div class="cold-state is-active" data-cold-state="offer">
+              <div class="program-hero">
+                <div>
+                  <p class="eyebrow">Review Preview Program</p>
+                  <h3>Try selected new products for an honest Product review.</h3>
+                  <p>
+                    You are seeing this because you often review products in Paper & novelty and Home decor.
+                  </p>
+                </div>
+                <div class="program-metrics">
+                  <strong>4.9</strong>
+                  <span>Your average review helpfulness score</span>
+                </div>
+              </div>
+
+              <article class="offer-card">
+                <img src="assets/greeting-card.svg" alt="Greeting card product illustration" />
+                <div class="offer-copy">
+                  <div class="offer-topline">
+                    <span>Faire-funded pilot</span>
+                    <span>0 Product reviews</span>
+                  </div>
+                  <h3>Wholesale Letterpress Birthday Card Set</h3>
+                  <p>
+                    Get one free sample pack. Complete a verified, honest Product review within 14 days of delivery.
+                  </p>
+                  <div class="requirements">
+                    <span>Verified order</span>
+                    <span>50+ words</span>
+                    <span>3+ photos</span>
+                    <span>Relevance check</span>
+                  </div>
+                  <div class="prompt-actions">
+                    <button class="button dark" type="button" data-accept-offer>Accept sample</button>
+                    <button class="button ghost" type="button">Not interested</button>
+                  </div>
+                </div>
+              </article>
+
+              <div class="accepted-state" data-accepted-state hidden>
+                <strong>Sample accepted</strong>
+                <p>
+                  The review request will open after delivery. Compensation does not depend on whether your review
+                  is positive.
+                </p>
+              </div>
+            </div>
+
+            <div class="cold-state" data-cold-state="after">
+              <div class="product-grid compact-product">
+                <div class="product-gallery">
+                  <img class="product-main-image" src="assets/greeting-card.svg" alt="Greeting card product illustration" />
+                </div>
+                <div class="product-copy">
+                  <div class="brand-row">
+                    <span>Juniper Letterpress</span>
+                    <span class="muted">New Brand</span>
+                  </div>
+                  <h3>Wholesale Letterpress Birthday Card Set</h3>
+                  <p class="price-line"><span>WSP</span> $2.75 <span>MSRP $5.50</span></p>
+                  <div class="trust-badge full success">
+                    <div>
+                      <strong>3 meaningful Product reviews</strong>
+                      <p>Photos, merchandising notes, and quality details from verified retailers.</p>
+                    </div>
+                  </div>
+                  <button class="button dark full-width" type="button">Unlock wholesale pricing</button>
+                </div>
+              </div>
+              <div class="review-module seeded">
+                <div class="reviews-tabs">
+                  <button class="is-active" type="button">Product reviews (3)</button>
+                  <button type="button">Brand reviews (3)</button>
+                </div>
+                <article class="review-card highlighted">
+                  <img src="assets/shop-shelf.svg" alt="" />
+                  <div>
+                    <strong>Heavy paper, clean print, easy register add-on.</strong>
+                    <p>
+                      The sample pack looked more premium in person than in the listing. Three designs sold in
+                      the first weekend, especially the floral card.
+                    </p>
+                    <span>Received sample for an honest review - Apr 26, 2026</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <p class="eyebrow">Recommendation</p>
+        <h2>Keep review collection focused on places where evidence changes the buying decision.</h2>
+        <p>
+          Passive Brand signals cover the broad reliability question. Targeted asks fill product-review gaps where
+          one more review matters. Incentives should stay selective until Faire proves the seeded reviews create
+          enough conversion and reorder lift to justify the subsidy.
+        </p>
+        <a class="button primary" href="#top">Back to top</a>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+dist/
+build/
+*.log
+.playwright-mcp/
+faire-prototype-*.png
+__pycache__/
+*.pyc
